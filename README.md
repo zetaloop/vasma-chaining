@@ -1,3 +1,6 @@
+> [!TIP]
+> 不再维护，因为我们有了更好的 [zetaloop/Overcast](https://github.com/zetaloop/Overcast)
+
 # Vasma Chaining
 
 该分支仅为上游 [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) 项目添加了一点儿实验性的好玩的功能。
